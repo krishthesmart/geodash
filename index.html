@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#080b18">
+  <title>Pulsebound — a rhythm runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Pulsebound home"><span class="mark">P</span><span>PULSE<span class="accent">BOUND</span></span></a>
+      <div class="top-note"><span class="live-dot"></span> A tiny world of timing & momentum</div>
+      <button id="soundButton" class="sound-button" aria-label="Toggle sound">♫ <span>Sound on</span></button>
+    </header>
+    <section class="stage-wrap" aria-label="Game">
+      <canvas id="game" width="960" height="540" tabindex="0" aria-label="Pulsebound game canvas"></canvas>
+      <div class="below">
+        <span id="hint">SPACE / arrows jump · hold to fly · R retry · ESC menu</span>
+        <span>Built for the beat <i>◆</i></span>
+      </div>
+    </section>
+    <footer>Original rhythm-platformer · Progress and custom stages stay on this device</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
